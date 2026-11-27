@@ -18,7 +18,7 @@ jobs:
     - name: 设置 Node.js 环境
       uses: actions/setup-node@v3
       with:
-        node-version: '24 # 使用 Node.js 18 版本
+        node-version: '24' # 使用 Node.js 18 版本
 
     - name: 安装依赖并执行签到脚本（带重试）
       run: |
